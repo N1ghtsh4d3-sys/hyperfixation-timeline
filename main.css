@@ -9,6 +9,8 @@ body {
     padding: 0;
     color: #600189;
 }
+
+
 #timeline {
     h2 {
        font-size: 1.7rem;
@@ -21,6 +23,17 @@ body {
     border: 2px solid #600189;
     font-size: 1rem;
 }
+
+main a {
+    display: block;
+    color: #600189;
+    text-decoration: none;
+}
+
+main a:hover {
+    background: #ff00c8;
+    color: #500667;
+} 
 
 main {
     margin: 20px;
@@ -51,21 +64,33 @@ section {
    border: 2px solid #6b0b03;
    color: #310804;
 }
+
 #hasbin-hotel-helluva-boss {
    background-color: #ff0000;
    border: 2px solid #990000;
    color: #470404;
 }   
+
 #project-hail-mary {
    background-color: #00fbff;
    border: 2px solid #07a49c;
    color: #04645f;
 }
+
 #south-park {
+    img {
+        margin-top: 20px;
+       max-width: 30%;
+       height: auto;
+   }
+   figcaption {
+       font-size: 0.7rem;
+   }    
    background-color: #ffdd00;
    border: 2px solid #df8c07;
    color: #9f6405;
 }
+
 #harry-potter {
    background-color: #12912b;
    border: 2px solid #054612;
