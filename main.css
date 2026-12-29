@@ -1,0 +1,73 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+body {
+    text-align: center;
+    font-family: 'Indie Flower', cursive, sans-serif;
+    background-color: #dd95ff;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+    color: #600189;
+}
+#timeline {
+    h2 {
+       font-size: 1.7rem;
+       margin: 10px 0;
+        }
+    background-color: #dd00ff;
+    padding: 3px;
+    margin: 20px 0;
+    border-radius: 0px;
+    border: 2px solid #600189;
+    font-size: 1rem;
+}
+
+main {
+    margin: 20px;
+    padding: 5px;
+    
+}
+
+section {
+    h2 {
+        font-size: 1.5rem;
+        margin: 10px 0px -15px;
+    }
+    margin: 40px 50px;
+    font-size: 0.8rem;
+    padding: 3px;
+    border-radius: 10px;
+
+}
+#supernatural {
+   img {
+       max-width: 50%;
+       height: auto;
+   }
+   figcaption {
+       font-size: 0.7rem;
+   }    
+   background-color: #ac1c0f;
+   border: 2px solid #6b0b03;
+   color: #310804;
+}
+#hasbin-hotel-helluva-boss {
+   background-color: #ff0000;
+   border: 2px solid #990000;
+   color: #470404;
+}   
+#project-hail-mary {
+   background-color: #00fbff;
+   border: 2px solid #07a49c;
+   color: #04645f;
+}
+#south-park {
+   background-color: #ffdd00;
+   border: 2px solid #df8c07;
+   color: #9f6405;
+}
+#harry-potter {
+   background-color: #12912b;
+   border: 2px solid #054612;
+   color: #054612;
+}
