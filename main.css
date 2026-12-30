@@ -8,6 +8,7 @@ body {
     margin: 0;
     padding: 0;
     color: #600189;
+     text-decoration: none;
 }
 
 header {
@@ -21,6 +22,7 @@ header {
     padding: 5px;
     border: 7px double #600189;
     margin: 25px;
+    text-decoration: none;
    }
 
 #timeline {
@@ -33,25 +35,22 @@ header {
     border-radius: 0px;
     border: 7px double #600189;
     font-size: 1rem;
-    padding: 0px;
-    margin: 0px;
+    margin: auto 120px 20px;
+    padding: 5px;
 }
 
-header a {
+#timeline a {
     color: #600189;
     text-decoration: none;
 }
 
-header a:hover {
+#timeline a:hover {
     background: #ff00c8;
     color: #500667;
+    padding: 5px;
+    border-radius: 15px;
 } 
 
-header {
-    margin: 20px;
-    padding: 5px;
-    
-}
 
 section {
     box-align: center;
@@ -130,5 +129,5 @@ footer {
     border-radius: 10px;
     padding: 10px;
     border: 7px double #600189;
-    margin: 25px auto 0;
+    margin: 25px auto 10px;
 }
