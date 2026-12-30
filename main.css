@@ -10,90 +10,125 @@ body {
     color: #600189;
 }
 
-main {
+header {
    h1 {
        font-size: 2.5rem;
        margin: 10px 0 0;
    }
-   header {
     background-color: #ff00c8;
     color: #890184;
     border-radius: 10px;
     padding: 5px;
-    border: 2px solid #600189;
+    border: 7px double #600189;
+    margin: 25px;
    }
-}
 
 #timeline {
     h2 {
-       font-size: 1.7rem;
+       font-size: 1.7rem; 
+       margin: 10px 0 0;
         }
          text-align: center;
     background-color: #dd00ff;
-    margin: 20px 0;
     border-radius: 0px;
-    border: 2px solid #600189;
+    border: 7px double #600189;
     font-size: 1rem;
+    padding: 0px;
+    margin: 0px;
 }
 
-main a {
+header a {
     color: #600189;
     text-decoration: none;
 }
 
-main a:hover {
+header a:hover {
     background: #ff00c8;
     color: #500667;
 } 
 
-main {
+header {
     margin: 20px;
     padding: 5px;
     
 }
 
 section {
+    box-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     h2 {
         font-size: 1.5rem;
         margin: 10px 0px -15px;
     }
-    margin: 40px 50px;
+
     font-size: 0.8rem;
     padding: 3px;
     border-radius: 10px;
+    border: 7px double #000000;
     img {
         margin-top: 20px;
        max-width: 50%;
        height: auto;
    }
+   h3 {
+       font-size: 1.3rem;
+       margin: 10px 0 5px;
+   }
+   ul {
+       margin: 0px;
+       list-style-type: none;
+       padding-left: 0px;
+   }
 
 }
+
+.card {
+    padding: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.connector {
+    width: 10px;
+    height: 25px;
+    background-color: #000000;
+    margin: 0 auto;
+}
+
 #supernatural {
    background-color: #ac1c0f;
-   border: 2px solid #6b0b03;
    color: #310804;
 }
 
 #hasbin-hotel-helluva-boss {
    background-color: #ff0000;
-   border: 2px solid #990000;
    color: #470404;
 }   
 
 #project-hail-mary {
    background-color: #00fbff;
-   border: 2px solid #07a49c;
    color: #04645f;
 }
 
 #south-park {
    background-color: #ffdd00;
-   border: 2px solid #df8c07;
    color: #9f6405;
 }
 
 #harry-potter {
    background-color: #12912b;
-   border: 2px solid #054612;
    color: #054612;
+}
+
+footer {
+    text-align: center;
+    background-color: #ff00c8;
+    color: #600189;
+    width: 50%;
+    border-radius: 10px;
+    padding: 10px;
+    border: 7px double #600189;
+    margin: 25px auto 0;
 }
