@@ -7,6 +7,6 @@ I decided I wanted to make something to show my different hyperfixations over ti
   - age 15 - South Park
   - age 15 - Harry Potter
 ## details
-- a section in the beginining that links each section for easy navigation
+- a section in the beginining that links each section for easy navigation (also changes color with hover)
 - each section of hyperfixation includes my favorite characters and ships
 - each section has a photo of the logo 
